@@ -1,0 +1,6 @@
+# Antigravity MCP конфиги с секретами
+.agent/mcp.json
+
+# Supabase локальные ключи
+.env.local
+.env.*.local
